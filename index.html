@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Портфолио — Креативный дизайн и разработка</title>
+  <meta name="description" content="Премиальное портфолио с проектами в области дизайна и разработки.">
+  <meta property="og:title" content="Портфолио — Креативный дизайн и разработка">
+  <meta property="og:description" content="Премиальное портфолио с проектами в области дизайна и разработки.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>◆</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Noise overlay -->
+  <div class="noise" aria-hidden="true"></div>
+
+  <!-- Cursor glow -->
+  <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <nav class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#" class="nav__logo">
+        <span class="nav__logo-mark">◆</span>
+        <span class="nav__logo-text">Портфолио</span>
+      </a>
+      <div class="nav__links" id="navLinks">
+        <a href="#about" class="nav__link">Обо мне</a>
+        <a href="#projects" class="nav__link">Проекты</a>
+        <a href="#contact" class="nav__link">Контакт</a>
+      </div>
+      <button class="nav__burger" id="navBurger" aria-label="Меню">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <div class="mobile-menu__inner">
+      <a href="#about" class="mobile-menu__link">Обо мне</a>
+      <a href="#projects" class="mobile-menu__link">Проекты</a>
+      <a href="#contact" class="mobile-menu__link">Контакт</a>
+    </div>
+  </div>
+
+  <!-- Hero -->
+  <section class="hero" id="hero">
+    <div class="hero__bg">
+      <img src="nova/%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA%20%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B0%202026-07-19%20203727.png" alt="Фон" class="hero__bg-img" loading="eager">
+      <div class="hero__bg-overlay"></div>
+    </div>
+    <div class="hero__content">
+      <h1 class="hero__title reveal">
+        <span class="hero__title-line">Создаю</span>
+        <span class="hero__title-line hero__title-line--accent">Цифровые</span>
+        <span class="hero__title-line">Впечатления</span>
+      </h1>
+      <p class="hero__subtitle reveal">Разрабатываю премиальные интерфейсы и визуальные решения, которые повышают ценность брендов.</p>
+      <a href="#projects" class="hero__cta reveal">
+        <span>Смотреть проекты</span>
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"></line><polyline points="19 12 12 19 5 12"></polyline></svg>
+      </a>
+    </div>
+    <div class="hero__scroll-indicator">
+      <div class="hero__scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="about__grid">
+        <div class="about__left">
+          <div class="section-label reveal">Обо мне</div>
+          <h2 class="about__title reveal">Стремлюсь создавать <em>осмысленный</em> цифровой опыт</h2>
+        </div>
+        <div class="about__right">
+          <p class="about__text reveal">Более 1,5 лет опыта в full-stack разработке и UX/UI дизайне. Специализируюсь на создании цифровых продуктов, совмещающих эстетику и функциональность.</p>
+          <p class="about__text reveal">Мой подход объединяет техническую точность и креативное видение, гарантируя каждому проекту визуальное воздействие и удобство пользователя.</p>
+          <div class="about__skills reveal">
+            <div class="about__skill">
+              <div class="about__skill-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><line x1="3" y1="9" x2="21" y2="9"></line><line x1="9" y1="21" x2="9" y2="9"></line></svg>
+              </div>
+              <span>UI/UX Дизайн</span>
+            </div>
+            <div class="about__skill">
+              <div class="about__skill-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+              </div>
+              <span>Фронтенд</span>
+            </div>
+            <div class="about__skill">
+              <div class="about__skill-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
+              </div>
+              <span>Full Stack</span>
+            </div>
+            <div class="about__skill">
+              <div class="about__skill-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19l7-7 3 3-7 7-3-3z"></path><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"></path><path d="M2 2l7.586 7.586"></path><circle cx="11" cy="11" r="2"></circle></svg>
+              </div>
+              <span>Брендинг</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section class="projects" id="projects">
+    <div class="container">
+      <div class="section-label reveal">Проекты</div>
+      <h2 class="projects__heading reveal">Избранные работы</h2>
+    </div>
+
+    <!-- Project: Aurora Motors -->
+    <div class="project-block reveal">
+      <div class="container">
+        <div class="project-block__header">
+          <h3 class="project-block__title">Aurora Motors</h3>
+          <p class="project-block__desc">Айдентика автомобильного бренда и цифровой опыт</p>
+        </div>
+      </div>
+      <div class="project-block__gallery">
+        <div class="project-block__item">
+          <img src="aurora%20motors/%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA%20%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B0%202026-07-19%20202810.png" alt="Aurora Motors" loading="lazy">
+        </div>
+        <div class="project-block__item">
+          <img src="aurora%20motors/%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA%20%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B0%202026-07-19%20202837.png" alt="Aurora Motors" loading="lazy">
+        </div>
+        <div class="project-block__item">
+          <img src="aurora%20motors/%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA%20%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B0%202026-07-19%20202904.png" alt="Aurora Motors" loading="lazy">
+        </div>
+        <div class="project-block__item">
+          <img src="aurora%20motors/%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA%20%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B0%202026-07-19%20202941.png" alt="Aurora Motors" loading="lazy">
+        </div>
+        <div class="project-block__item">
+          <img src="aurora%20motors/%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA%20%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B0%202026-07-19%20203006.png" alt="Aurora Motors" loading="lazy">
+        </div>
+        <div class="project-block__item">
+          <img src="aurora%20motors/%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA%20%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B0%202026-07-19%20203034.png" alt="Aurora Motors" loading="lazy">
+        </div>
+        <div class="project-block__item">
+          <img src="aurora%20motors/%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA%20%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B0%202026-07-19%20204115.png" alt="Aurora Motors" loading="lazy">
+        </div>
+        <div class="project-block__item">
+          <img src="aurora%20motors/%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA%20%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B0%202026-07-19%20204140.png" alt="Aurora Motors" loading="lazy">
+        </div>
+      </div>
+    </div>
+
+    <!-- Project: Nova -->
+    <div class="project-block reveal">
+      <div class="container">
+        <div class="project-block__header">
+          <h3 class="project-block__title">Nova</h3>
+          <p class="project-block__desc">Современный дизайн цифрового продукта и интерфейсов</p>
+        </div>
+      </div>
+      <div class="project-block__gallery">
+        <div class="project-block__item">
+          <img src="nova/%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA%20%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B0%202026-07-19%20203511.png" alt="Nova" loading="lazy">
+        </div>
+        <div class="project-block__item">
+          <img src="nova/%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA%20%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B0%202026-07-19%20203544.png" alt="Nova" loading="lazy">
+        </div>
+        <div class="project-block__item">
+          <img src="nova/%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA%20%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B0%202026-07-19%20203602.png" alt="Nova" loading="lazy">
+        </div>
+        <div class="project-block__item">
+          <img src="nova/%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA%20%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B0%202026-07-19%20203650.png" alt="Nova" loading="lazy">
+        </div>
+        <div class="project-block__item">
+          <img src="nova/%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA%20%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B0%202026-07-19%20203707.png" alt="Nova" loading="lazy">
+        </div>
+        <div class="project-block__item">
+          <img src="nova/%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA%20%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B0%202026-07-19%20203727.png" alt="Nova" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Statistics -->
+  <section class="stats" id="stats">
+    <div class="container">
+      <div class="stats__grid">
+        <div class="stat reveal">
+          <div class="stat__number" data-count="2">0</div>
+          <div class="stat__plus">+</div>
+          <div class="stat__label">Проектов</div>
+        </div>
+        <div class="stat reveal">
+          <div class="stat__number" data-count="100">0</div>
+          <div class="stat__percent">%</div>
+          <div class="stat__label">Креатив</div>
+        </div>
+        <div class="stat reveal">
+          <div class="stat__number" data-count="2">0</div>
+          <div class="stat__label">Коллекции</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="contact__grid">
+        <div class="contact__left">
+          <div class="section-label reveal">Контакт</div>
+          <h2 class="contact__heading reveal">Давайте создадим что-то <em>уникальное</em> вместе</h2>
+          <p class="contact__text reveal">Есть проект? Напишите мне в Telegram — обсудим детали и начнём работу.</p>
+        </div>
+        <div class="contact__right">
+          <div class="contact__tg reveal">
+            <a href="https://t.me/tewiqpy" class="contact__tg-link" target="_blank" rel="noopener">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.479.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>
+              <span>@tewiqpy</span>
+            </a>
+            <p class="contact__tg-text">Напишите мне в Telegram — отвечаю быстро</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox__close" id="lightboxClose" aria-label="Закрыть">
+      <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+    </button>
+    <button class="lightbox__nav lightbox__nav--prev" id="lightboxPrev" aria-label="Предыдущее фото">
+      <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
+    </button>
+    <button class="lightbox__nav lightbox__nav--next" id="lightboxNext" aria-label="Следующее фото">
+      <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+    </button>
+    <div class="lightbox__content">
+      <img src="" alt="" class="lightbox__img" id="lightboxImg">
+    </div>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
